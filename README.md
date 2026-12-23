@@ -2,7 +2,7 @@
 
 An exhaustive, source-verified dataset of material, atomic, nuclear, optical, acoustic, and field-frequency properties — organized as a periodic-table-style grid of property cells, waves of ingestion, and a governed integrity record.
 
-**Compiled by Aaron Q. Dees** (Decoding the System / Deus OS research program). Free, non-commercial, educational/research use. See `FC_RELEASE_ATTRIBUTIONS_20261223.md` for the source-by-source license ledger and attributions.
+**Compiled by Aaron Q. Dees** (DNAi — Deus Nexus Ai · EMP Software). Free, non-commercial, educational/research use. See `FC_RELEASE_ATTRIBUTIONS_20261223.md` for the source-by-source license ledger and attributions.
 
 ## What's inside
 

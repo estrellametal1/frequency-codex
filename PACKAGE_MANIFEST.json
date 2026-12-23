@@ -1,0 +1,252 @@
+{
+ "package": "frequency-codex release",
+ "files": 49,
+ "total_bytes": 85553281,
+ "files_list": [
+  {
+   "path": ".gitattributes",
+   "bytes": 74,
+   "sha256": "30ffe35eb019cdf9c9ce84a2af3482bccb64bb2f0696d794914dccf5dcbd574e"
+  },
+  {
+   "path": "ATTRIBUTIONS.md",
+   "bytes": 4179,
+   "sha256": "d9c8220e1aaca896b012e8ed09948c2858dd0bc639b93e872406475a05fceb1f"
+  },
+  {
+   "path": "COMPLETION_RECORD.md",
+   "bytes": 4352,
+   "sha256": "3781309f805c563f88e7041e6a8e611fb23a3bdac4788166ca2148d57c429596"
+  },
+  {
+   "path": "COVERAGE_MATRIX.md",
+   "bytes": 5892,
+   "sha256": "29ec6c323d3190a609536addf2d92443f556407295e0404eb4dcb0d682e6968a"
+  },
+  {
+   "path": "EQUATION_LIBRARY.md",
+   "bytes": 5903,
+   "sha256": "43aa272aed4a59be624c0d1179ced143c661356ed12e48d1325bbdb4660d1bbd"
+  },
+  {
+   "path": "MATERIAL_PASSPORTS_TOP50.md",
+   "bytes": 13994,
+   "sha256": "6c5a54e7a3b82528488eca07d3ed97b683a90517da53e9312e582ca602a80a4e"
+  },
+  {
+   "path": "README.md",
+   "bytes": 2706,
+   "sha256": "93600517585441a901209d0cea8f9c4a8d83d99556ab55c07bb4761903e35c1d"
+  },
+  {
+   "path": "SCHEMA_V11_CONSOLIDATION.md",
+   "bytes": 3371,
+   "sha256": "e70f86e3d6d35c97d802dcaf990575af072e4c57dd6adcccbdc7365d9985e32a"
+  },
+  {
+   "path": "waves/FC_PHASE2_WAVE1B_NUCLEAR.zip",
+   "bytes": 510685,
+   "sha256": "6d3015e14078a7f6c1191b84b541fa86fb01d96551800506c0eef78900620e53"
+  },
+  {
+   "path": "waves/FC_PHASE2_WAVE1C_ATOMICWEIGHTS.zip",
+   "bytes": 6023,
+   "sha256": "4e7be4bb0afca10c983e3ae8c3cc65d3bebec0e4fa6306fa7dd75fe09a0751f7"
+  },
+  {
+   "path": "waves/FC_PHASE2_WAVE1D_XCOM.zip",
+   "bytes": 1218743,
+   "sha256": "f87fac435c8b7c4550478705ceb4e93a4243e9f98b445a50102b20c61bc72a98"
+  },
+  {
+   "path": "waves/FC_PHASE2_WAVE1E_WIKIDATA.zip",
+   "bytes": 62743,
+   "sha256": "472affdc40bb8489d05f70646bb037b53771a13b160cba76f4357b2e70d811d7"
+  },
+  {
+   "path": "waves/FC_PHASE2_WAVE1F2_R190_OBSERVATIONS.zip",
+   "bytes": 8561,
+   "sha256": "2de230cb1464be32930de56bdd7c377edb39dc6d580ec049fbed3f8e100b069a"
+  },
+  {
+   "path": "waves/FC_PHASE2_WAVE1F_R191_ROCKCORE.zip",
+   "bytes": 58224,
+   "sha256": "c3c23e25e11b8b48d489781368235103ca91588abf060205975115e92ed6cc08"
+  },
+  {
+   "path": "waves/FC_PHASE2_WAVE1G_ELEMENT_PROPERTIES.zip",
+   "bytes": 13584,
+   "sha256": "8712ba95bc7f9cec34410a5f0a9d99451b514c9617f9d42f23d324517e3d4cad"
+  },
+  {
+   "path": "waves/FC_PHASE2_WAVE1H_WORKBOOK_IMPORT.zip",
+   "bytes": 47682,
+   "sha256": "20df07feb2714d0c01e72f1271f4666f661ee435fc1f7cdccfd1cabc173747f8"
+  },
+  {
+   "path": "waves/FC_PHASE2_WAVE1I_THZ_REFRACTIVEINDEX.zip",
+   "bytes": 11176330,
+   "sha256": "804fb3f631c444d25eb55f522cb69fcb01e264ab71835a0539b281f43a3d4a16"
+  },
+  {
+   "path": "waves/FC_PHASE2_WAVE1J_ACOUSTIC.zip",
+   "bytes": 70968,
+   "sha256": "5d66d923675b6dd00691de2e39757fb6b20e1121afc31014cf7d9d3c9524ea4a"
+  },
+  {
+   "path": "waves/FC_PHASE2_WAVE1K_ACOUSTIC_ONO.zip",
+   "bytes": 43207,
+   "sha256": "0b0fe674e206242b7b4b537a4ed27abfcfcfa8a4767a32d38575a2a960b6bf4b"
+  },
+  {
+   "path": "waves/FC_PHASE2_WAVE1L_MMWAVE_NIST.zip",
+   "bytes": 543227,
+   "sha256": "a6150de66e18354865ac9dec6a446b13d575e91d1c5de0c0f9be0687ed86ee5d"
+  },
+  {
+   "path": "waves/FC_PHASE2_WAVE1M_EUV_XRAYDB.zip",
+   "bytes": 10954440,
+   "sha256": "e8db9f2b4002542af1597213cbed49c066cc4d298a191a9e62def9fbb091c686"
+  },
+  {
+   "path": "waves/FC_PHASE2_WAVE1N_A7P2_WORKBOOK.zip",
+   "bytes": 1983026,
+   "sha256": "1712eb1963c48ba30b27b4a41535753d2cd25a88278cdb5e111fe9387c882ab7"
+  },
+  {
+   "path": "waves/FC_PHASE2_WAVE1O_A7P2_MULTIBLOCK.zip",
+   "bytes": 5043193,
+   "sha256": "adda692e7005e82554b4afc4a1ea0002e771269c710969d5792221cac01f7e11"
+  },
+  {
+   "path": "waves/FC_PHASE2_WAVE1P_ZENODO20_ROCKPROPS.zip",
+   "bytes": 471231,
+   "sha256": "11d08937f557b42b2f4315ba528abcd991056e3d4381d81cdb04ebe6c586e6e6"
+  },
+  {
+   "path": "waves/FC_PHASE2_WAVE1Q_REFIDX_FULLRANGE.zip",
+   "bytes": 25838337,
+   "sha256": "5cfd63762a626a496d8008ea372a5aaa6d08e9af9531804d692e2b7f9f4acb51"
+  },
+  {
+   "path": "waves/FC_PHASE2_WAVE1R_VALGARDUR_GRIMSEL.zip",
+   "bytes": 414836,
+   "sha256": "9b9483ec7147a8a4155e1670ff0a277ae98558f3ddffa6ccd6976cb76729ef3a"
+  },
+  {
+   "path": "waves/FC_PHASE2_WAVE1S_REFIDX_FULLTREE.zip",
+   "bytes": 19447466,
+   "sha256": "3be9cb92f8680acabe625c934a6b8ce1341a5c6260baae982ba1173b9f065051"
+  },
+  {
+   "path": "waves/FC_PHASE2_WAVE1T_POPOOLA_RESOLVED.zip",
+   "bytes": 3205,
+   "sha256": "aa3a357349733ab1600d5ada5f28de11dbb77aec0ae452cede91b414c369559b"
+  },
+  {
+   "path": "waves/FC_PHASE2_WAVE1U_FORMULA_POWERLAW.zip",
+   "bytes": 295814,
+   "sha256": "2dd35b9cfbd8c9cb933703848872651c2e26538ed0feed8be399ce4011a72a03"
+  },
+  {
+   "path": "waves/FC_PHASE2_WAVE1V_FORMULA_ALLFAMILIES.zip",
+   "bytes": 3120924,
+   "sha256": "408a58bec552ebb8107be58a4173676772bb7a01a1cbeb2d86ec665e1c0dc3b2"
+  },
+  {
+   "path": "waves/FC_PHASE2_WAVE1W_N2_NONLINEAR.zip",
+   "bytes": 22935,
+   "sha256": "fbd72487064eaad58b4c36b11bc384de9dc9657b95b9522938649aae87f63a61"
+  },
+  {
+   "path": "waves/FC_PHASE2_WAVE1X_POPOOLA_PAPER_DRY.zip",
+   "bytes": 4647,
+   "sha256": "70c58c86ea995b41b6cb6dc5ca146c5f364b02c7bc347dfc825aa5ff5ff5b4c5"
+  },
+  {
+   "path": "waves/FC_PHASE2_WAVE1Y_POPOOLA_GR025_DRY.zip",
+   "bytes": 1971,
+   "sha256": "a509756d7dd0fa728b7b6ff404f0544e25982caf0722940fa6be37c73709e856"
+  },
+  {
+   "path": "waves/FC_PHASE2_WAVE1Z_POPOOLA_EFFT.zip",
+   "bytes": 8334,
+   "sha256": "a87f7761d4bd1f3619f49cb42ac86f66796b2e645658587c9b8404f1c4316d80"
+  },
+  {
+   "path": "waves/FC_PHASE2_WAVE1_NIST.zip",
+   "bytes": 359877,
+   "sha256": "fb20ae8c2a57a0ead28f3d53ae44ff2c87328e511b5ff1e9af082fe5d850c9e4"
+  },
+  {
+   "path": "waves/FC_PHASE2_WAVE2A_POPOOLA_SATURATED.zip",
+   "bytes": 8675,
+   "sha256": "18b432abefa99d728b559611ffe7e3d00b4496b41c6bf4163e31d2ec8421cf83"
+  },
+  {
+   "path": "waves/FC_PHASE2_WAVE2B_TN2312_MAGNETIC.zip",
+   "bytes": 2211,
+   "sha256": "22c347f74636d08aede8a9e43f60da49c5c2e081d0d0b5058ff550e545a33083"
+  },
+  {
+   "path": "waves/FC_PHASE2_WAVE2C_SWEAVER_PROPERTIES.zip",
+   "bytes": 87349,
+   "sha256": "84117c1ee37d652ed244cdb86d0657ffd4a3bf5097e319441ca19038cbc587a1"
+  },
+  {
+   "path": "waves/FC_PHASE2_WAVE2D_SWEAVER_PENDING_RESOLVED.zip",
+   "bytes": 35910,
+   "sha256": "0fbb0f85b8b7e5c71f46f9302d8a9dade92b3fccb49d35e0e572c5e3d992df99"
+  },
+  {
+   "path": "waves/FC_PHASE2_WAVE2E_SI_CONSTANTS_A9_A10.zip",
+   "bytes": 739,
+   "sha256": "045d3947410382c2551c5a49fa05920aff5b13f7152bad1aa650558187e8ac46"
+  },
+  {
+   "path": "waves/FC_PHASE2_WAVE2F_ROSTOCK_CONDITION_IR.zip",
+   "bytes": 3469363,
+   "sha256": "c20532276ae0b6d27746c507b918dfedcb70742c304f187fd60da8a9535b6a87"
+  },
+  {
+   "path": "waves/FC_PHASE2_WAVE2G_SECOND_SOURCE_PHASE_TRANSITIONS.zip",
+   "bytes": 7452,
+   "sha256": "7c4ddc5466115c7a61419eca7b711e6191750de588d91514d633b9a0bb9f5030"
+  },
+  {
+   "path": "waves/FC_PHASE2_WAVE2H_DATAHUB_SECOND_SOURCE.zip",
+   "bytes": 21659,
+   "sha256": "75989dcd1ee50335c74798f3c7c560bfc359e756d757115130461302de9f0c49"
+  },
+  {
+   "path": "waves/FC_PHASE2_WAVE2K_GLASS_COMPOSITIONS.zip",
+   "bytes": 1093,
+   "sha256": "bc3652f488e9d13b262c2bb872b7282caa36642f8beb88a2b356817c0902d407"
+  },
+  {
+   "path": "waves/FC_PHASE2_WAVE2L_HARDNESS_VICKERS.zip",
+   "bytes": 1910,
+   "sha256": "35c7cee07d32ed58b02a5e793139fcb72e6b96cdd2e4d4c955240c3665ef51cc"
+  },
+  {
+   "path": "waves/FC_PHASE2_WAVE2M_HARDNESS_BRINELL.zip",
+   "bytes": 2354,
+   "sha256": "d7a1977ced6d68ce47140057c6ffc274b58a6a82b51977f3960ac7ff24b92214"
+  },
+  {
+   "path": "waves/FC_PHASE2_WAVE2N_BRINELL_LIT_RESOLVED.zip",
+   "bytes": 1124,
+   "sha256": "3a2a5462af2b75f143da22997dbc3c0b521ebd283236617de7b04c7c371bb75a"
+  },
+  {
+   "path": "waves/FC_PHASE2_WAVE2O_BRINELL_CROSSSCALE.zip",
+   "bytes": 1091,
+   "sha256": "ad27c070dc04dc1d4d862c1d7dfb35fa30abf811a8d0999d8bb65b85031747c8"
+  },
+  {
+   "path": "waves/FC_PHASE2_WAVE2P_KONLY_REINGEST.zip",
+   "bytes": 141667,
+   "sha256": "5f04045c8133b7de09ad3a3f040237449010e3beb54fb7f23b225554e6950379"
+  }
+ ]
+}

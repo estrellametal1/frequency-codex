@@ -1,6 +1,7 @@
 # Frequency Codex — Attributions & License Ledger
 
-**Compiled and prepared by:** Aaron Q. Dees (Decoding the System / Deus OS research program) — compilation, schema design, ingestion, verification, and curation.
+**Compiled and prepared by:** Aaron Q. Dees (DNAi — Deus Nexus Ai · EMP Software) — compilation, schema design, ingestion, verification, and curation.
+**Publishing entity:** EMP Software (DBA of the software company; DNAi — Deus Nexus Ai is the parent project).
 **Release posture:** free, non-commercial, educational/research use. No charging, no sale. Attribution to all source creators below.
 **Date:** 2026-12-23.
 
