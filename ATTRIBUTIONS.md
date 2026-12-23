@@ -26,7 +26,7 @@
 
 ## Compilation credit
 
-**Aaron Q. Dees** — conception, schema design (grid schema freeze v1.0.0), source acquisition, ingestion pipelines, verification/cross-check program, integrity corrections, and curation of the Frequency Codex (2024–2026 program). Cite as: *Dees, A.Q. (2026). Frequency Codex: an exhaustive, source-verified dataset of material, atomic, nuclear, optical, acoustic, and field-frequency properties [Computer software/dataset]. GitHub (release venue TBD).*
+**Aaron Q. Dees** — conception, schema design (grid schema freeze v1.0.0), source acquisition, ingestion pipelines, verification/cross-check program, integrity corrections, and curation of the Frequency Codex (2024–2026 program). Cite as: *Dees, A.Q. (2026). Frequency Codex: an exhaustive, source-verified dataset of material, atomic, nuclear, optical, acoustic, and field-frequency properties [Computer software/dataset]. GitHub: https://github.com/estrellametal1/frequency-codex*
 
 ## Non-commercial statement
 

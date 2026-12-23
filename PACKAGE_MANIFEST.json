@@ -1,7 +1,8 @@
 {
  "package": "frequency-codex release",
- "files": 49,
- "total_bytes": 85553281,
+ "version": "v1.0.0",
+ "files": 55,
+ "total_bytes": 88147554,
  "files_list": [
   {
    "path": ".gitattributes",
@@ -9,9 +10,34 @@
    "sha256": "30ffe35eb019cdf9c9ce84a2af3482bccb64bb2f0696d794914dccf5dcbd574e"
   },
   {
+   "path": "assets/frequency-codex-banner.jpg",
+   "bytes": 475952,
+   "sha256": "f21ce496db8e4e4093bf3498ce0794fde1ac33d2ebe87351f00aa55612f886c0"
+  },
+  {
+   "path": "assets/frequency-codex-emblem.jpg",
+   "bytes": 495040,
+   "sha256": "9d9eab4fe5a2dae67196a55f160f7972128b38786855702636144cbdbe57093c"
+  },
+  {
+   "path": "assets/frequency-codex-periodic-table.png",
+   "bytes": 567612,
+   "sha256": "38789ad6ef8ceeb8bcfa38b7ed57aa77f6b7232c2106192ff73899b4ba360946"
+  },
+  {
+   "path": "assets/frequency-codex-spectrum.jpg",
+   "bytes": 503561,
+   "sha256": "73b0da4a3dbfd2c6d3c699967f6dd3ca8c3b183f2717ebd4f43794d01312ee18"
+  },
+  {
+   "path": "assets/frequency-codex-waves-chart.png",
+   "bytes": 543516,
+   "sha256": "20901ffdead31516cc678f6da44699def6cf0946029c9ab1b8ea74e5cd387a47"
+  },
+  {
    "path": "ATTRIBUTIONS.md",
-   "bytes": 4179,
-   "sha256": "d9c8220e1aaca896b012e8ed09948c2858dd0bc639b93e872406475a05fceb1f"
+   "bytes": 4314,
+   "sha256": "1b46312ec0212b88ddf58425c66dafe4d7940e8cc332e1ed0e3eeec080e1484d"
   },
   {
    "path": "COMPLETION_RECORD.md",
@@ -30,18 +56,28 @@
   },
   {
    "path": "MATERIAL_PASSPORTS_TOP50.md",
-   "bytes": 13994,
-   "sha256": "6c5a54e7a3b82528488eca07d3ed97b683a90517da53e9312e582ca602a80a4e"
+   "bytes": 13778,
+   "sha256": "f524f2f9b7b3587058f9e479d96257bb650c48ae09443205668da0d4a70f43e9"
   },
   {
    "path": "README.md",
-   "bytes": 2706,
-   "sha256": "93600517585441a901209d0cea8f9c4a8d83d99556ab55c07bb4761903e35c1d"
+   "bytes": 6037,
+   "sha256": "efb91a5f1786cfd01a842f7e4e91185a68370dc2a0be9a839d804520cc9fad70"
   },
   {
    "path": "SCHEMA_V11_CONSOLIDATION.md",
    "bytes": 3371,
    "sha256": "e70f86e3d6d35c97d802dcaf990575af072e4c57dd6adcccbdc7365d9985e32a"
+  },
+  {
+   "path": "streaming_query.py",
+   "bytes": 5342,
+   "sha256": "94cd5d52bdee8f574dad266c45d15f0ca04154dad7e9400bc888bb4dd37eca01"
+  },
+  {
+   "path": "waves/FC_PHASE2_WAVE1_NIST.zip",
+   "bytes": 359877,
+   "sha256": "fb20ae8c2a57a0ead28f3d53ae44ff2c87328e511b5ff1e9af082fe5d850c9e4"
   },
   {
    "path": "waves/FC_PHASE2_WAVE1B_NUCLEAR.zip",
@@ -172,11 +208,6 @@
    "path": "waves/FC_PHASE2_WAVE1Z_POPOOLA_EFFT.zip",
    "bytes": 8334,
    "sha256": "a87f7761d4bd1f3619f49cb42ac86f66796b2e645658587c9b8404f1c4316d80"
-  },
-  {
-   "path": "waves/FC_PHASE2_WAVE1_NIST.zip",
-   "bytes": 359877,
-   "sha256": "fb20ae8c2a57a0ead28f3d53ae44ff2c87328e511b5ff1e9af082fe5d850c9e4"
   },
   {
    "path": "waves/FC_PHASE2_WAVE2A_POPOOLA_SATURATED.zip",
